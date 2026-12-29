@@ -2,6 +2,8 @@ export const SITE_URL = 'https://www.bobworden.com';
 export const EMAIL = 'bob@bobworden.com';
 export const AMAZON_URL = 'https://www.amazon.com/dp/1917505639';
 export const NAM_URL = 'https://www.namadr.com/neutrals/bob-worden-esq/';
+/** The "Schedule this Neutral" link on Bob's NAM profile. */
+export const NAM_SCHEDULE_URL = 'https://www.namadr.com/new-matter/?schedule=bob-worden-esq';
 export const SUPER_LAWYERS_URL =
   'https://profiles.superlawyers.com/new-york/melville/lawyer/robert-p-worden/2002b209-2407-432d-b0bd-5eec0cc0383f.html';
 export const LAW_FIRM_URL = 'https://pvrklaw.com/attorney/robert-worden/';

@@ -1,6 +1,6 @@
 <script>
   import Seo from '$lib/Seo.svelte';
-  import { LAW_FIRM_URL, NAM_URL, SITE_URL, SUPER_LAWYERS_URL, breadcrumbs, person } from '$lib/site';
+  import { LAW_FIRM_URL, NAM_SCHEDULE_URL, NAM_URL, SITE_URL, SUPER_LAWYERS_URL, breadcrumbs, person } from '$lib/site';
   import ProfileCard from '../ProfileCard.svelte';
 </script>
 
@@ -73,6 +73,13 @@
 </section>
 
 <section class="bw-page-content-width mx-auto w-full px-4 pb-16">
+  <h2 class="font-semibold text-2xl mb-4">Schedule a mediation or arbitration</h2>
+  <p class="mb-8 max-w-xl">
+    <a href={NAM_SCHEDULE_URL} class="underline">Schedule with Bob online</a> through National
+    Arbitration and Mediation (NAM), or call NAM at
+    <a href="tel:+18003582550" class="underline whitespace-nowrap">1-800-358-2550</a>.
+  </p>
+
   <h2 class="font-semibold text-2xl mb-4">Professional profiles</h2>
   <p class="mb-2">Bob is also listed professionally as Robert P. Worden.</p>
   <ul class="list-disc pl-5">

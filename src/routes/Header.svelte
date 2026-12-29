@@ -6,7 +6,8 @@
     ['Articles', '/articles'],
     ['Book', '/book'],
     ['About Bob', '/about'],
-    ['Resources', '/resources']
+    ['Resources', '/resources'],
+    ['Contact', '#contact']
   ];
 
   $: path = $page.url.pathname;
@@ -21,7 +22,8 @@
     <nav aria-label="Main">
       <ul class="list-none flex flex-wrap gap-x-3 md:gap-x-8 p-0">
         {#each links as [label, href]}
-          <li>
+          <!-- On phones the name above is the home link, which leaves room for Contact on one row. -->
+          <li class:max-sm:hidden={href === '/'}>
             <a
               {href}
               class="block py-3 hover:underline underline-offset-4"

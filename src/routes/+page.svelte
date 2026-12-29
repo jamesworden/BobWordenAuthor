@@ -2,7 +2,7 @@
   import ArticleCard from '$lib/ArticleCard.svelte';
   import Seo from '$lib/Seo.svelte';
   import { articles } from '$lib/articles';
-  import { LAW_FIRM_URL, NAM_URL, SITE_URL, SUPER_LAWYERS_URL, person } from '$lib/site';
+  import { LAW_FIRM_URL, NAM_SCHEDULE_URL, NAM_URL, SITE_URL, SUPER_LAWYERS_URL, person } from '$lib/site';
   import TriangleGraphic from './TriangleGraphic.svelte';
 
   const profiles = [
@@ -119,7 +119,8 @@
         liability and construction accidents under New York's Labor Law.
       </p>
 
-      <a href="/about" class="inline-block py-2 no-underline italic">About Bob's experience →</a>
+      <a href={NAM_SCHEDULE_URL} class="block w-fit py-2 font-semibold underline underline-offset-4">Schedule with Bob through NAM →</a>
+      <a href="/about" class="block w-fit py-2 no-underline italic">About Bob's experience →</a>
     </div>
 
     <div class="flex-1 flex flex-col">
