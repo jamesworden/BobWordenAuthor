@@ -113,14 +113,15 @@ h2 {
 }
 
 @media print {
+  /* !important: Tailwind's utility classes would otherwise win. */
   header,
   a[href='#main'] {
-    display: none;
+    display: none !important;
   }
 
   main article {
-    max-width: none;
-    padding: 0;
-    box-shadow: none;
+    max-width: none !important;
+    padding: 0 !important;
+    box-shadow: none !important;
   }
 }
