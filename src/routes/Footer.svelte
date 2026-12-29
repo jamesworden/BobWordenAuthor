@@ -28,7 +28,7 @@
               >customerservice@namadr.com</a
             >
             {@html '<!--/email_off-->'}
-            <a href={NAM_URL} class="py-1 underline hover:text-white">Bob's NAM profile</a>
+            <a href={NAM_URL} ping="/ping" class="py-1 underline hover:text-white">Bob's NAM profile</a>
           </div>
         </address>
       </div>

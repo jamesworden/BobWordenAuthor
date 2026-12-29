@@ -52,7 +52,7 @@
         <p class="text-gray-600 mb-6">Paperback · ISBN 978-1-917505-63-5 · Copyright © 2024</p>
 
         <a
-          href={AMAZON_URL}
+          href={AMAZON_URL} ping="/ping"
           class="inline-block text-white bg-yellow-700 py-3 px-8 uppercase tracking-wide shadow-lg font-bold motion-safe:hover:scale-105 hover:bg-yellow-800 transition">
           Order on Amazon
         </a>
@@ -65,13 +65,13 @@
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-white">
       <div>
         <h2 class="font-semibold mb-4 text-2xl">
-          <a href={AMAZON_URL} class="hover:text-yellow-500 transition">Now available on Amazon.</a>
+          <a href={AMAZON_URL} ping="/ping" class="hover:text-yellow-500 transition">Now available on Amazon.</a>
         </h2>
         <hr class="h-px w-1/6 bg-white" />
       </div>
 
       <div class="max-w-xl">
-        In this book, <a class="underline hover:text-yellow-500 transition" href={AMAZON_URL}>How to Stop Wars and Save the World</a>, Bob Worden analyzes
+        In this book, <a class="underline hover:text-yellow-500 transition" href={AMAZON_URL} ping="/ping">How to Stop Wars and Save the World</a>, Bob Worden analyzes
         the conflicts which led to fighting three American wars. He reveals
         surprising stories which most people don't know. Learn how to settle
         disputes of any kind, while learning the key facts and circumstances which
