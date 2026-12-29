@@ -21,7 +21,7 @@
         </h2>
         <address class="not-italic">
           <p class="py-1">990 Stewart Avenue, 1st Floor, Garden City, NY 11530</p>
-          <div class="flex flex-wrap gap-x-5">
+          <div class="flex flex-wrap gap-x-5 gap-y-3 md:gap-y-0">
             <a href="tel:+18003582550" class="py-1 underline hover:text-white">1-800-358-2550</a>
             {@html '<!--email_off-->'}
             <a href="mailto:customerservice@namadr.com" class="py-1 underline hover:text-white"
