@@ -124,7 +124,7 @@
         liability and construction accidents under New York's Labor Law.
       </p>
 
-      <a href={NAM_SCHEDULE_URL} class="block w-fit py-2 font-semibold underline underline-offset-4">Schedule with Bob through NAM →</a>
+      <a href={NAM_SCHEDULE_URL} ping="/ping" class="block w-fit py-2 font-semibold underline underline-offset-4">Schedule with Bob through NAM →</a>
       <a href="/about" class="block w-fit py-2 no-underline italic">About Bob's experience →</a>
     </div>
 

@@ -75,7 +75,7 @@
 <section class="bw-page-content-width mx-auto w-full px-4 pb-16">
   <h2 class="font-semibold text-2xl mb-4">Schedule a mediation or arbitration</h2>
   <p class="mb-8 max-w-xl">
-    <a href={NAM_SCHEDULE_URL} class="underline">Schedule with Bob online</a> through National
+    <a href={NAM_SCHEDULE_URL} ping="/ping" class="underline">Schedule with Bob online</a> through National
     Arbitration and Mediation (NAM), or call NAM at
     <a href="tel:+18003582550" class="underline whitespace-nowrap">1-800-358-2550</a>.
   </p>

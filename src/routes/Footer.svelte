@@ -29,7 +29,7 @@
             >
             {@html '<!--/email_off-->'}
             <a href={NAM_URL} ping="/ping" class="py-2.5 md:py-1 underline hover:text-white">Bob's NAM profile</a>
-            <a href={NAM_SCHEDULE_URL} class="py-2.5 md:py-1 underline hover:text-white">Schedule with Bob</a>
+            <a href={NAM_SCHEDULE_URL} ping="/ping" class="py-2.5 md:py-1 underline hover:text-white">Schedule with Bob</a>
           </div>
         </address>
       </div>
