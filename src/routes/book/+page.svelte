@@ -75,12 +75,12 @@
         the conflicts which led to fighting three American wars. He reveals
         surprising stories which most people don't know. Learn how to settle
         disputes of any kind, while learning the key facts and circumstances which
-        ignited the Revolutionary, Civil and Vietnam Wars. Using the mistakes
-        leaders made in these conflicts,
+        ignited the Revolutionary, Civil and Vietnam Wars.
       </div>
 
       <div class="max-w-xl">
-        Bob explains principles of settlement and negotiation, and demonstrates
+        Using the mistakes leaders made in these conflicts, Bob explains
+        principles of settlement and negotiation, and demonstrates
         why settlement, if possible, is always preferable to going to war. Bob
         avoids unnecessary details and dates, and tells the stories behind the
         wars, captivating readers, who are fascinated to learn what these wars
