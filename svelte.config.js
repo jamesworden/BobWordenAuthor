@@ -7,7 +7,10 @@ const config = {
   kit: {
     adapter: adapter(),
     // Root-relative asset URLs, so 404.html works at any URL depth.
-    paths: { relative: false }
+    paths: { relative: false },
+    // Inline all CSS. During a deploy, Cloudflare can briefly serve an old page whose
+    // stylesheet is already gone, which would show visitors an unstyled site.
+    inlineStyleThreshold: Infinity
   }
 };
 
