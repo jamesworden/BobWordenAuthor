@@ -24,7 +24,9 @@
         >
           Resources
         </h1>
-        <h2 class="text-xl opacity-70">How to Stop Wars and Save the World</h2>
+        <h2 class="text-xl opacity-70">
+          <a href="/book" class="underline">How to Stop Wars and Save the World</a>
+        </h2>
       </div>
     </div>
   </div>

@@ -7,7 +7,7 @@
 
 <Seo
   title="How to Stop Wars and Save the World - Book by Bob Worden"
-  description="What the Revolution, the Civil War and Vietnam teach about negotiation, settlement and leadership. A readable history by mediator Bob Worden, in paperback on Amazon."
+  description="What the Revolution, the Civil War and Vietnam teach about negotiation, settlement and leadership. A readable history by mediator Bob Worden, in paperback, Kindle and audiobook."
   type="book"
   image="/images/book-social.jpg"
   imageAlt="Cover of How to Stop Wars and Save the World by Bob Worden"
@@ -49,7 +49,7 @@
           Lessons in Negotiation, Settlement and Leadership
         </h2>
 
-        <p class="text-gray-600 mb-6">Paperback · ISBN 978-1-917505-63-5 · Copyright © 2024</p>
+        <p class="text-gray-600 mb-6">Paperback, Kindle and audiobook · Paperback ISBN 978-1-917505-63-5 · Copyright © 2024</p>
 
         <a
           href={AMAZON_URL}
@@ -90,4 +90,8 @@
     </div>
   </section>
 
+  <p class="text-lg text-gray-700">
+    See the <a href="/resources" class="underline">histories and lectures behind the book</a>, or read
+    <a href="/articles" class="underline">Bob's essays</a>.
+  </p>
 </div>
