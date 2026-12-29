@@ -264,7 +264,7 @@
     it provides. Thoughtful voting, not violence, will create a better America.
   </p>
 
-  <p class="italic text-sm mt-8">
+  <p class="italic text-base mt-8">
     Note: The primary source for the stories contained here is a wonderful book
     by University of Virginia Professor Alan Taylor, American Civil Wars. After
     reading this book and Alan Taylor's prior American Colonies: The Settling

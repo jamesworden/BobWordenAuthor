@@ -728,7 +728,7 @@
     in America, just as it was in France 240 years ago.
   </p>
 
-  <p class="italic text-sm mt-8">
+  <p class="italic text-base mt-8">
     Bob Worden © 4/20/26<br>
     Author of How to Stop Wars and Save the World: Lessons in Negotiation,
     Settlement and Leadership. I am indebted to Prof. Suzanne Desan and
