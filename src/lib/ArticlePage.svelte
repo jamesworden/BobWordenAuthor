@@ -1,13 +1,15 @@
 <script lang="ts">
   import { page } from '$app/stores';
   import Seo from '$lib/Seo.svelte';
-  import { formatDate, getArticle } from '$lib/articles';
+  import { articles, formatDate, getArticle } from '$lib/articles';
   import { SITE_URL, author, breadcrumbs } from '$lib/site';
 
   // Taken from the URL, so a copied article can't keep the old article's details.
   const slug = $page.url.pathname.split('/').pop() ?? '';
   const article = getArticle(slug);
   const path = `/articles/${slug}`;
+  // The next older essay; the oldest leads back to the newest.
+  const next = articles[(articles.indexOf(article) + 1) % articles.length];
 </script>
 
 <Seo
@@ -51,7 +53,13 @@
           >How to Stop Wars and Save the World</a
         >.
       </p>
-      <a href="/articles" class="text-yellow-700 hover:text-yellow-800 font-semibold">
+      {#if next !== article}
+        <p>
+          Read next:
+          <a href="/articles/{next.slug}" class="text-yellow-700 underline font-semibold">{next.title}</a>
+        </p>
+      {/if}
+      <a href="/articles" class="w-fit py-2 text-yellow-700 hover:text-yellow-800 font-semibold">
         ← All articles
       </a>
     </div>
