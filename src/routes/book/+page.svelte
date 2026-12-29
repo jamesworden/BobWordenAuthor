@@ -49,7 +49,7 @@
           Lessons in Negotiation, Settlement and Leadership
         </h2>
 
-        <p class="text-gray-600 mb-6">Paperback, Kindle and audiobook · ISBN 978-1-917505-63-5 (paperback) · Copyright © 2024</p>
+        <p class="text-gray-600 mb-6">Paperback, Kindle and audiobook · <span class="whitespace-nowrap">ISBN 978-1-917505-63-5</span> (paperback) · Copyright © 2024</p>
 
         <a
           href={AMAZON_URL}
