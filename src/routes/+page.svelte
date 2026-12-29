@@ -1,5 +1,6 @@
 <script>
   import ArticleCard from '$lib/ArticleCard.svelte';
+  import BookCard from '$lib/BookCard.svelte';
   import Seo from '$lib/Seo.svelte';
   import { articles } from '$lib/articles';
   import { LAW_FIRM_URL, NAM_SCHEDULE_URL, NAM_URL, SITE_URL, SUPER_LAWYERS_URL, person } from '$lib/site';
@@ -74,6 +75,10 @@
       {#each articles.slice(0, 4) as article}
         <ArticleCard {article} />
       {/each}
+    </div>
+
+    <div class="mt-8">
+      <BookCard />
     </div>
   </div>
 </section>
