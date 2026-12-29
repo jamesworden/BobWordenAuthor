@@ -1,6 +1,19 @@
-### Deployment
+# bobworden.com
 
-1. Run the `build` NPM script.
-2. Run `ntl deploy`
-3. Verify that the temporary Netlify website is to okay for production.
-4. Run `ntl deploy --prod`
+A static SvelteKit site: every page is prerendered and ships no client-side JavaScript.
+Requires Node 22 or newer to deploy (Wrangler needs it).
+
+### Add an article
+
+1. Add an entry to `src/lib/articles.ts` (slug, title, date, description, excerpt).
+2. Create `src/routes/articles/<slug>/+page.svelte`, copying an existing article.
+
+The home page, `/articles`, sitemap, search tags and structured data update themselves.
+When an article's text changes meaningfully, set `updated` on its entry.
+
+### Deploy (Cloudflare Workers static assets)
+
+1. Run `npx wrangler login` once.
+2. Run `npm run deploy`.
+
+Settings live in `wrangler.jsonc`, `static/_headers` and `static/_redirects`.

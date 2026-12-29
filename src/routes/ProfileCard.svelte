@@ -1,19 +1,27 @@
 <script>
-  import bob_worden from '$lib/images/bob-worden.png';
+  import bob320 from '$lib/images/bob-worden-320.webp';
+  import bob640 from '$lib/images/bob-worden-640.webp';
 </script>
 
 <section
   class="horisontal-bg px-6 shadow-xl flex flex-col relative bg-slate-200 mt-16"
 >
-  <picture class="-mt-16">
-    <img src={bob_worden} alt="Bob Worden" class="sm:max-w-xs" />
-  </picture>
+  <img
+    src={bob640}
+    srcset="{bob320} 320w, {bob640} 640w"
+    sizes="320px"
+    width="640"
+    height="480"
+    loading="lazy"
+    alt="Bob Worden outdoors beside the water"
+    class="-mt-16 h-auto w-full max-w-xs"
+  />
 
-  <h3 class="text-gray-600 uppercase my-6">Bob Worden, Esq.</h3>
+  <h2 class="text-gray-600 uppercase my-6">Bob Worden, Esq.</h2>
 
-  <h3 class="uppercase font-semibold max-w-80">
-    Bob is an award winning mediator and arbitrator.
-  </h3>
+  <p class="uppercase font-semibold max-w-80">
+    Bob is an award-winning mediator and arbitrator.
+  </p>
 
   <p class="my-8 max-w-80">
     His careful analysis of detail, combined with his ability to explain complex

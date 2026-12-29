@@ -1,14 +1,18 @@
 <script>
-  import book_cover from '$lib/images/book-cover.jpg';
+  import cover320 from '$lib/images/book-cover-320.webp';
+  import cover640 from '$lib/images/book-cover-640.webp';
+  import Seo from '$lib/Seo.svelte';
+  import { AMAZON_URL, book, breadcrumbs } from '$lib/site';
 </script>
 
-<svelte:head>
-  <title>Bob's Book - How to Stop Wars and Save the World</title>
-  <meta
-    name="description"
-    content="Bob Worden's Latest Title, How to Stop Wars and Save the World"
-  />
-</svelte:head>
+<Seo
+  title="How to Stop Wars and Save the World - Book by Bob Worden"
+  description="What the Revolution, the Civil War and Vietnam teach about negotiation, settlement and leadership. A readable history by mediator Bob Worden, in paperback on Amazon."
+  type="book"
+  image="/images/book-social.jpg"
+  imageAlt="Cover of How to Stop Wars and Save the World by Bob Worden"
+  schema={[book, breadcrumbs(['Home', '/'], ['Book', '/book'])]}
+/>
 
 <div class="bw-page-content-width mx-auto py-12 px-4">
   <!-- Book Header Section -->
@@ -17,37 +21,39 @@
       <!-- Book Cover -->
       <div class="flex-shrink-0">
         <div class="bg-slate-600 p-3 shadow-lg max-w-xs">
-          <picture>
-            <img
-              src={book_cover}
-              alt="How to Stop Wars and Save the World"
-              class="w-full -mt-6 -ml-6"
-            />
-          </picture>
+          <img
+            src={cover640}
+            srcset="{cover320} 320w, {cover640} 640w"
+            sizes="296px"
+            width="640"
+            height="1031"
+            fetchpriority="high"
+            alt="Cover of How to Stop Wars and Save the World by Bob Worden"
+            class="w-full h-auto -mt-6 -ml-6"
+          />
         </div>
       </div>
 
       <!-- Book Info -->
       <div class="flex-1">
-        <h3 class="uppercase text-gray-600 tracking-widest mb-2 text-sm">
-          <span>Bob Worden's New Title</span>
-        </h3>
+        <p class="uppercase text-gray-600 tracking-widest mb-2 text-sm">
+          <span>By Bob Worden</span>
+        </p>
 
         <h1 class="font-semibold text-gray-700 text-3xl md:text-4xl mb-3">
           How to Stop Wars and Save the World
         </h1>
 
         <h2 class="text-xl text-gray-600 mb-6">
-          Lessons in Negotiation, Settlement, and Leadership
+          Lessons in Negotiation, Settlement and Leadership
         </h2>
 
-        <p class="text-gray-600 mb-6">Copyright © 2024</p>
+        <p class="text-gray-600 mb-6">Paperback · ISBN 978-1-917505-63-5 · Copyright © 2024</p>
 
         <a
-          href="https://a.co/d/ejuS2hT"
-          class="inline-block text-white bg-yellow-600 py-3 px-8 uppercase tracking-wide shadow-lg font-bold hover:scale-105 hover:bg-yellow-500 transition"
-          target="_blank">
-          Order Now
+          href={AMAZON_URL}
+          class="inline-block text-white bg-yellow-700 py-3 px-8 uppercase tracking-wide shadow-lg font-bold motion-safe:hover:scale-105 hover:bg-yellow-800 transition">
+          Order on Amazon
         </a>
       </div>
     </div>
@@ -58,17 +64,17 @@
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-white">
       <div>
         <h2 class="font-semibold mb-4 text-2xl">
-          <a href="https://a.co/d/ejuS2hT" class="hover:text-yellow-500 transition">Now available on Amazon.</a>
+          <a href={AMAZON_URL} class="hover:text-yellow-500 transition">Now available on Amazon.</a>
         </h2>
         <hr class="h-px w-1/6 bg-white" />
       </div>
 
       <div class="max-w-xl">
-        In this new book, <a class="underline hover:text-yellow-500 transition" href="https://a.co/d/ejuS2hT">How to Stop Wars and Save the World</a>, Bob Worden analyzes
+        In this book, <a class="underline hover:text-yellow-500 transition" href={AMAZON_URL}>How to Stop Wars and Save the World</a>, Bob Worden analyzes
         the conflicts which led to fighting three American wars. He reveals
         surprising stories which most people don't know. Learn how to settle
         disputes of any kind, while learning the key facts and circumstances which
-        ignited the Revolutionary, Civil and Vietnam wars. Using the mistakes
+        ignited the Revolutionary, Civil and Vietnam Wars. Using the mistakes
         leaders made in these conflicts,
       </div>
 

@@ -1,0 +1,10 @@
+/About /about 301
+/Book /book 301
+/Articles /articles 301
+/Resources /resources 301
+/about.html /about 301
+/book.html /book 301
+/articles.html /articles 301
+/resources.html /resources 301
+/articles/:slug/ /articles/:slug 301
+/:page/ /:page 301

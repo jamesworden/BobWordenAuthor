@@ -13,3 +13,6 @@ vite.config.ts.timestamp-*
 
 # Local Netlify folder
 .netlify
+
+# Local Cloudflare folder
+.wrangler
