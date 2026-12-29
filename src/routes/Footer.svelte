@@ -11,7 +11,7 @@
         <h2 class="text-white font-medium text-base">Contact Bob</h2>
         <!-- email_off stops Cloudflare replacing the address with "[email protected]" for non-JS readers. -->
         {@html '<!--email_off-->'}
-        <a href="mailto:{EMAIL}" class="inline-block py-2.5 md:py-1 underline hover:text-white">{EMAIL}</a>
+        <a href="mailto:{EMAIL}" ping="/ping" class="inline-block py-2.5 md:py-1 underline hover:text-white">{EMAIL}</a>
         {@html '<!--/email_off-->'}
       </div>
 
@@ -28,7 +28,7 @@
               >customerservice@namadr.com</a
             >
             {@html '<!--/email_off-->'}
-            <a href={NAM_URL} class="py-2.5 md:py-1 underline hover:text-white">Bob's NAM profile</a>
+            <a href={NAM_URL} ping="/ping" class="py-2.5 md:py-1 underline hover:text-white">Bob's NAM profile</a>
             <a href={NAM_SCHEDULE_URL} class="py-2.5 md:py-1 underline hover:text-white">Schedule with Bob</a>
           </div>
         </address>
