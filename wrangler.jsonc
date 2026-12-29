@@ -3,6 +3,7 @@
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
   "preview_urls": false,
+  "routes": [{ "pattern": "www.bobworden.com/*", "zone_name": "bobworden.com" }],
   "assets": {
     "directory": "./build",
     "html_handling": "drop-trailing-slash",
