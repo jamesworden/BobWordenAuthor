@@ -2,7 +2,6 @@
   import Seo from '$lib/Seo.svelte';
   import { LAW_FIRM_URL, NAM_URL, SITE_URL, SUPER_LAWYERS_URL, breadcrumbs, person } from '$lib/site';
   import ProfileCard from '../ProfileCard.svelte';
-  import TriangleGraphic from '../TriangleGraphic.svelte';
 </script>
 
 <Seo

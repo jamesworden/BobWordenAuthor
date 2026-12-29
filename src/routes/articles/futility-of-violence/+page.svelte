@@ -2,7 +2,7 @@
   import ArticlePage from '$lib/ArticlePage.svelte';
 </script>
 
-<ArticlePage slug="futility-of-violence">
+<ArticlePage>
   <p>
     It has been a hell of a time, with so many shootings that you couldn't
     keep up with them. Sometimes we forget-- in the immediacy of the present-

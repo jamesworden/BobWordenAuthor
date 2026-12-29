@@ -6,7 +6,7 @@
 
 <footer class="flex justify-center py-8 bg-slate-800 text-gray-300">
   <div class="w-full px-6 max-w-6xl flex flex-col md:flex-row md:justify-between gap-6">
-    <div class="md:max-w-xs">
+    <div class="md:max-w-xs md:shrink-0">
       <h2 class="text-white font-medium mb-2">Contact Bob</h2>
       <!-- email_off stops Cloudflare replacing the address with "[email protected]" for non-JS readers. -->
       {@html '<!--email_off-->'}

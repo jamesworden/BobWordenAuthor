@@ -4,8 +4,9 @@ export default {
   theme: {
     extend: {},
     screens: {
-      sm: '500px',
-      md: '876px'
+      // 500px and 876px; em so layouts adapt to the reader's font size.
+      sm: '31.25em',
+      md: '54.75em'
     }
   },
   plugins: []

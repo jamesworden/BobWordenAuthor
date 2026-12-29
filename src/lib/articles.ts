@@ -33,6 +33,16 @@ export const articles: Article[] = ([
   }
 ] satisfies Article[]).sort((a, b) => b.date.localeCompare(a.date));
 
+// Fail the build on a mistyped date instead of publishing "Invalid Date".
+for (const { slug, date, updated } of articles) {
+  for (const d of [date, updated ?? date]) {
+    const parsed = new Date(`${d}T00:00:00Z`);
+    if (isNaN(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== d) {
+      throw new Error(`${slug}: bad date "${d}", use YYYY-MM-DD`);
+    }
+  }
+}
+
 export function getArticle(slug: string): Article {
   const article = articles.find((a) => a.slug === slug);
   if (!article) throw new Error(`Unknown article: ${slug}`);

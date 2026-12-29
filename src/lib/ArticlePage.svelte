@@ -1,10 +1,11 @@
 <script lang="ts">
+  import { page } from '$app/stores';
   import Seo from '$lib/Seo.svelte';
   import { formatDate, getArticle } from '$lib/articles';
   import { SITE_URL, author, breadcrumbs } from '$lib/site';
 
-  export let slug: string;
-
+  // Taken from the URL, so a copied article can't keep the old article's details.
+  const slug = $page.url.pathname.split('/').pop() ?? '';
   const article = getArticle(slug);
   const path = `/articles/${slug}`;
 </script>

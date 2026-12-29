@@ -19,7 +19,8 @@
   <section class="mb-12">
     <div class="flex flex-col md:flex-row gap-8 items-start">
       <!-- Book Cover -->
-      <div class="flex-shrink-0">
+      <!-- Fixed width reserves the cover's space before it loads. -->
+      <div class="flex-shrink-0 w-[18.5rem] max-w-full">
         <div class="bg-slate-600 p-3 shadow-lg max-w-xs">
           <img
             src={cover640}

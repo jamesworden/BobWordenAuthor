@@ -14,6 +14,7 @@
   .triangle {
     width: 0;
     height: 0;
+    forced-color-adjust: none;
     border-left: 14px solid transparent;
     border-right: 14px solid transparent;
   }

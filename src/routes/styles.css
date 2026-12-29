@@ -5,6 +5,57 @@
 @tailwind components;
 @tailwind utilities;
 
+/* System fonts resized to match the web fonts, so text doesn't move when those load. */
+@font-face {
+  font-family: 'Assistant Fallback';
+  src: local('Arial'), local('ArialMT');
+  font-weight: 200 500;
+  size-adjust: 91.98%;
+  ascent-override: 111.01%;
+  descent-override: 31.2%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Assistant Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT');
+  font-weight: 600 800;
+  size-adjust: 87.86%;
+  ascent-override: 116.21%;
+  descent-override: 32.67%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Assistant Fallback Android';
+  src: local('Roboto'), local('Roboto-Regular');
+  font-weight: 200 800;
+  size-adjust: 92.63%;
+  ascent-override: 110.22%;
+  descent-override: 30.98%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Martel Fallback';
+  src: local('Times New Roman Bold'), local('TimesNewRomanPS-BoldMT');
+  font-weight: 600;
+  size-adjust: 110%;
+  ascent-override: 102.27%;
+  descent-override: 51.09%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Martel Fallback Android';
+  src: local('Noto Serif'), local('NotoSerif');
+  font-weight: 600;
+  size-adjust: 99.65%;
+  ascent-override: 112.89%;
+  descent-override: 56.4%;
+  line-gap-override: 0%;
+}
+
 :root {
   --color-white: #ffffff;
 
@@ -29,12 +80,12 @@ body {
   margin: 0;
   padding: 0;
   background-color: #f9fafb;
-  font-family: 'Assistant Variable', sans-serif;
+  font-family: 'Assistant Variable', 'Assistant Fallback', 'Assistant Fallback Android', sans-serif;
   overflow-wrap: anywhere;
 }
 
 h1 {
-  font-family: 'Martel', serif;
+  font-family: 'Martel', 'Martel Fallback', 'Martel Fallback Android', serif;
 }
 
 h2 {
@@ -52,4 +103,24 @@ h2 {
     transparent 75%,
     #e5e7eb 25%
   );
+}
+
+/* Keep keyboard focus clear of the sticky header (the `md` breakpoint). */
+@media (min-width: 54.75em) {
+  html {
+    scroll-padding-top: 5rem;
+  }
+}
+
+@media print {
+  header,
+  a[href='#main'] {
+    display: none;
+  }
+
+  main article {
+    max-width: none;
+    padding: 0;
+    box-shadow: none;
+  }
 }

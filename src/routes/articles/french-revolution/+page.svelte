@@ -2,7 +2,7 @@
   import ArticlePage from '$lib/ArticlePage.svelte';
 </script>
 
-<ArticlePage slug="french-revolution">
+<ArticlePage>
   <p>
     People often speak nonsense, only to look foolish
     later, like today's Progressive feminists standing up for
