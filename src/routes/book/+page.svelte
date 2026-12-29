@@ -14,18 +14,18 @@
   schema={[book, breadcrumbs(['Home', '/'], ['Book', '/book'])]}
 />
 
-<div class="bw-page-content-width mx-auto py-12 px-4">
+<div class="bw-page-content-width mx-auto w-full py-12 px-4">
   <!-- Book Header Section -->
   <section class="mb-12">
     <div class="flex flex-col md:flex-row gap-8 items-start">
       <!-- Book Cover -->
       <!-- Fixed width reserves the cover's space before it loads. -->
-      <div class="flex-shrink-0 w-[18.5rem] max-w-full">
+      <div class="flex-shrink-0 w-48 md:w-[18.5rem] max-w-full">
         <div class="bg-slate-600 p-3 shadow-lg max-w-xs">
           <img
             src={cover640}
             srcset="{cover320} 320w, {cover640} 640w"
-            sizes="296px"
+            sizes="(min-width: 54.75em) 296px, 192px"
             width="640"
             height="1031"
             fetchpriority="high"
@@ -53,7 +53,7 @@
 
         <a
           href={AMAZON_URL}
-          class="inline-block text-white bg-yellow-700 py-3 px-8 uppercase tracking-wide shadow-lg font-bold motion-safe:hover:scale-105 hover:bg-yellow-800 transition">
+          class="inline-block text-white bg-yellow-700 border-2 border-yellow-700 hover:border-yellow-800 py-3 px-8 uppercase tracking-wide shadow-lg font-bold motion-safe:hover:scale-105 hover:bg-yellow-800 transition">
           Order on Amazon
         </a>
       </div>
