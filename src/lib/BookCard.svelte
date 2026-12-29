@@ -11,7 +11,7 @@
     height="516"
     loading="lazy"
     alt=""
-    class="w-24 md:w-36 h-auto shrink-0"
+    class="w-24 md:w-28 h-auto shrink-0"
   />
   <div>
     <h2 class="font-semibold text-xl md:text-2xl text-gray-800 mb-3">

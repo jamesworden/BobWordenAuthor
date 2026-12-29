@@ -8,7 +8,7 @@
   <div class="w-full px-6 max-w-6xl">
     <div class="flex flex-col md:flex-row md:justify-between gap-4">
       <div class="md:shrink-0">
-        <h2 class="text-white font-medium">Contact Bob</h2>
+        <h2 class="text-white font-medium text-base">Contact Bob</h2>
         <!-- email_off stops Cloudflare replacing the address with "[email protected]" for non-JS readers. -->
         {@html '<!--email_off-->'}
         <a href="mailto:{EMAIL}" class="inline-block py-2.5 md:py-1 underline hover:text-white">{EMAIL}</a>
@@ -16,11 +16,11 @@
       </div>
 
       <div>
-        <h2 class="text-white font-medium">
+        <h2 class="text-white font-medium text-base">
           Mediation &amp; Arbitration, through National Arbitration and Mediation (NAM)
         </h2>
         <address class="not-italic">
-          <p class="py-1">990 Stewart Avenue, 1st Floor, Garden City, NY 11530</p>
+          <p class="py-1">990 Stewart Avenue, 1st Floor, Garden City, NY&nbsp;11530</p>
           <div class="flex flex-wrap gap-x-5">
             <a href="tel:+18003582550" class="py-2.5 md:py-1 underline hover:text-white">1-800-358-2550</a>
             {@html '<!--email_off-->'}
