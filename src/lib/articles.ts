@@ -18,7 +18,7 @@ export const articles: Article[] = ([
     title: 'The Futility of Violence in the Quest for Change',
     date: '2026-10-02',
     description:
-      'Bob Worden examines historical political violence in America and argues for voting as the path to change.',
+      'From the 1856 caning of Senator Charles Sumner to today, Bob Worden looks at political violence in America and argues for voting as the path to change.',
     excerpt:
       'Examining historical political violence in America and the power of voting as the true path to change. A look back at 150 years of American political conflict and what it teaches us today.'
   },
