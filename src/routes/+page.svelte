@@ -126,7 +126,7 @@
       {#each profiles as { name, detail, href, bg }}
         <a
           {href}
-          ping={href === NAM_URL ? '/ping' : undefined}
+          ping="/ping"
           class="flex-1 {bg} hover:bg-yellow-700 transition px-4 md:pl-8 flex items-center py-4 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-white"
         >
           <div class="h-20 border-l border-gray-300 mr-4"></div>

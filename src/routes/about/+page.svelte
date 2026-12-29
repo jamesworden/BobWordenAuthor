@@ -77,7 +77,7 @@
   <p class="mb-2">Bob is also listed professionally as Robert P. Worden.</p>
   <ul class="list-disc pl-5">
     <li><a href={NAM_URL} ping="/ping" class="inline-block py-2 underline">National Arbitration and Mediation (NAM)</a></li>
-    <li><a href={LAW_FIRM_URL} class="inline-block py-2 underline">Perry, Van Etten, Rainis &amp; Kutner, LLP</a></li>
-    <li><a href={SUPER_LAWYERS_URL} class="inline-block py-2 underline">Super Lawyers</a></li>
+    <li><a href={LAW_FIRM_URL} ping="/ping" class="inline-block py-2 underline">Perry, Van Etten, Rainis &amp; Kutner, LLP</a></li>
+    <li><a href={SUPER_LAWYERS_URL} ping="/ping" class="inline-block py-2 underline">Super Lawyers</a></li>
   </ul>
 </section>
